@@ -1,0 +1,17 @@
+# Build outputs
+build/
+build-tsan/
+cmake-build-*/
+*.o
+*.a
+*.out
+*.wal
+
+# IDEs
+.vscode/
+.idea/
+compile_commands.json
+
+# OS
+.DS_Store
+Thumbs.db
